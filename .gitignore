@@ -1,0 +1,94 @@
+# --- Project data/images ---
+*.nc
+*.png
+# (add *.nc4 if you use it)
+
+# --- Byte-compiled / optimized / DLL files ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.dll
+
+# --- Distribution / packaging ---
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Installer logs ---
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Unit test / coverage reports ---
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.junit/
+
+# --- Type checkers / linters ---
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+.pylint.d/
+
+# --- Jupyter / IPython ---
+.ipynb_checkpoints/
+# Keep notebooks tracked; just ignore checkpoints
+
+# --- Environments ---
+.env
+.env.*
+.venv
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+.conda/
+conda-meta/
+# If you export envs, keep the YAML tracked by removing from ignore:
+# conda-env.yaml
+
+# --- IDEs / editors ---
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+.ropeproject/
+.spyproject/
+
+# --- Logs & temp files ---
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# results directory where BA is executed
+results*/
